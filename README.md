@@ -1,4 +1,4 @@
-![Нажме Айман — Software Development · Machine Learning](./banner.svg)
+![Нажме Айман](./banner.svg)
 
 ### Tech Stack
 
