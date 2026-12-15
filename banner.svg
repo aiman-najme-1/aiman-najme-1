@@ -26,29 +26,29 @@
          id="stop2" />
       <stop
          offset="1"
-         stop-color="#211B1A"
+         stop-color="#23171A"
          id="stop3" />
     </linearGradient>
     <radialGradient
        id="light">
       <stop
          offset=".62"
-         stop-color="#EB8B42"
+         stop-color="#DC1131"
          stop-opacity="0"
          id="stop4" />
       <stop
          offset=".87"
-         stop-color="#EC6E29"
+         stop-color="#E30F2F"
          stop-opacity=".08"
          id="stop5" />
       <stop
          offset=".97"
-         stop-color="#EC6E29"
+         stop-color="#E30F2F"
          stop-opacity=".26"
          id="stop6" />
       <stop
          offset="1"
-         stop-color="#FF9645"
+         stop-color="#FF1839"
          stop-opacity=".82"
          id="stop7" />
     </radialGradient>
@@ -105,7 +105,7 @@
        transform="translate(955 52) scale(1.02)"
        id="g12">
       <path
-         fill="#EB8B42"
+         fill="#DC1131"
          fill-rule="evenodd"
          d="M100 2 129.9 79H200L151.7 114.1 145.8 99H137.7L173 190 143 168 116.5 99H83.5L57 168 27 190 62.3 99H54.2L48.3 114.1 0 79H70.1ZM100 56 91.2 79H108.8Z"
          id="path12" />
