@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="name field">
+  <title id="name">Нажме Айман</title>
+  <desc id="field">Software Development · Machine Learning</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".22">
+      <stop stop-color="#0b1019"/><stop offset="1" stop-color="#101e36"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#115bd6" stop-opacity=".36"/><stop offset="1" stop-color="#1254be" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="559" x2="980">
+      <stop stop-color="#4795ff" stop-opacity="0"/><stop offset=".2" stop-color="#4795ff" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#8ee3ff"/><stop offset=".8" stop-color="#3d8cff"/>
+      <stop offset="1" stop-color="#6ba6ff" stop-opacity=".68"/>
+    </linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b5d8ff" opacity=".17"/></pattern>
+    <clipPath id="frame"><rect width="960" height="232" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="232" fill="url(#bg)"/>
+    <ellipse cx="806" cy="123" rx="268" ry="180" fill="url(#halo)"/>
+    <rect x="580" width="380" height="232" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#wave)" stroke-width="1.2">
+    <path d="M470 187 C637 170 640 10 750 52 S930 309 1010 34"/>
+    <path d="M470 190 C637 173 640 20 751 55 S930 301 1010 33"/>
+    <path d="M470 192 C637 177 641 30 753 59 S930 292 1010 32"/>
+    <path d="M470 195 C637 180 641 39 754 62 S930 284 1010 31"/>
+    <path d="M470 198 C637 183 642 49 755 66 S930 275 1010 29"/>
+    <path d="M470 200 C637 187 642 59 756 69 S930 267 1010 28"/>
+    <path d="M470 203 C637 190 643 69 758 73 S930 258 1010 27"/>
+    <path d="M470 205 C637 193 643 78 759 76 S930 250 1010 26"/>
+    <path d="M470 208 C637 197 644 88 760 80 S930 241 1010 25"/>
+    <path d="M470 211 C637 200 644 98 761 83 S930 233 1010 24"/>
+    <path d="M470 213 C637 203 644 108 763 86 S930 224 1010 22"/>
+    <path d="M470 216 C637 207 645 117 764 90 S930 216 1010 21"/>
+    <path d="M470 219 C637 210 645 127 765 93 S930 207 1010 20"/>
+    <path d="M470 221 C637 213 646 137 766 97 S930 199 1010 19"/>
+    <path d="M470 224 C637 217 646 147 768 100 S930 190 1010 18"/>
+    <path d="M470 227 C637 220 647 156 769 104 S930 182 1010 17"/>
+    <path d="M470 229 C637 223 647 166 770 107 S930 173 1010 15"/>
+    <path d="M470 232 C637 227 648 176 771 111 S930 165 1010 14"/>
+    <path d="M470 235 C637 230 648 186 773 114 S930 156 1010 13"/>
+    <path d="M470 237 C637 233 648 195 774 117 S930 148 1010 12"/>
+    <path d="M470 240 C637 237 649 205 775 121 S930 139 1010 11"/>
+    <path d="M470 242 C637 240 649 215 776 124 S930 131 1010 10"/>
+    <path d="M470 245 C637 243 650 225 778 128 S930 122 1010 8"/>
+    <path d="M470 248 C637 247 650 234 779 131 S930 114 1010 7"/>
+    <path d="M470 250 C637 250 651 244 780 135 S930 105 1010 6"/>
+    <path d="M470 253 C637 253 651 254 781 138 S930 97 1010 5"/>
+    <path d="M470 256 C637 257 652 264 783 142 S930 88 1010 4"/>
+    <path d="M470 258 C637 260 652 273 784 145 S930 80 1010 3"/>
+    <path d="M470 261 C637 263 652 283 785 148 S930 71 1010 1"/>
+    <path d="M470 264 C637 267 653 293 786 152 S930 63 1010 0"/>
+    <path d="M470 266 C637 270 653 303 788 155 S930 54 1010 -1"/>
+    <path d="M470 269 C637 273 654 312 789 159 S930 46 1010 -2"/>
+    <path d="M470 271 C637 277 654 322 790 162 S930 37 1010 -3"/>
+    <path d="M470 274 C637 280 655 332 791 166 S930 29 1010 -4"/>
+    <path d="M470 277 C637 283 655 342 793 169 S930 20 1010 -6"/>
+    <path d="M470 279 C637 287 656 351 794 173 S930 12 1010 -7"/>
+    <path d="M470 282 C637 290 656 361 795 176 S930 3 1010 -8"/>
+    </g>
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text x="49" y="115" font-weight="700" font-size="66" letter-spacing="-2.2" fill="#f8fbff">Нажме Айман</text>
+      <text x="52" y="165" font-size="25" letter-spacing="-.15" fill="#c6d8ee">Software Development<tspan fill="#56adff" font-weight="bold">&#160;·&#160;</tspan>Machine Learning</text>
+    </g>
+  </g>
+</svg>
